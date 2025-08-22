@@ -3,6 +3,15 @@
 Welcome to the ultimate **SQL Murder Mystery**!  
 Use SQL queries to investigate a murder in SQL City, analyze clues, identify suspects, and solve the case. Perfect for learners and data detectives alike!
 
+
+
+![SQL](https://img.shields.io/badge/Skill-SQL-00758F?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Database](https://img.shields.io/badge/Concept-Database-4CAF50?style=for-the-badge&logo=database&logoColor=white)
+![Queries](https://img.shields.io/badge/Skill-Query%20Writing-F39C12?style=for-the-badge&logo=sql&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Skill-Data%20Analysis-6f42c1?style=for-the-badge&logo=tableau&logoColor=white)
+![Problem Solving](https://img.shields.io/badge/Skill-Problem%20Solving-ff4500?style=for-the-badge&logo=leanpub&logoColor=white)
+![Logical Thinking](https://img.shields.io/badge/Skill-Logical%20Thinking-009688?style=for-the-badge&logo=brain&logoColor=white)
+
 ---
 
 ### 📋 Table of Contents
